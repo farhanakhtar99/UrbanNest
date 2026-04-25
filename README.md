@@ -3,9 +3,9 @@ Live Deployments: https://urbannest-csy2.onrender.com
 
 ## 📌 Project Overview
 
-**UrbanNest – Property Listing Platform** is a web-based application designed to help property owners and hosts list and showcase **apartments, villas, hotels, and rooms** for travelers and visitors. The platform focuses only on **property listing and discovery** and does **not include booking or payment functionality**.
+**🏡 UrbanNest – Property Listing Platform
 
-It serves as a digital directory where users can explore accommodation options and directly contact property owners for further communication.
+UrbanNest is a full-stack MERN-based web application that allows users to list and explore properties such as hotels, villas, flats, and more. It provides a seamless platform for property owners to showcase their listings and for users to discover accommodations with location insights.**
 
 ---
 

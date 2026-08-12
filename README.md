@@ -1,5 +1,5 @@
 # UrbanNest – Property Listing Platform
-Live Deployments: https://urbannest-csy2.onrender.com
+Live Deployments: https://urbannest-csy2.onrender.com/listings
 
 ## 📌 Project Overview
 
